@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+historial.db
+disponibilidad.csv
+equipos.csv
